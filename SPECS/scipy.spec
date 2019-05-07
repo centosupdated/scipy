@@ -16,7 +16,7 @@
 Summary:    Scientific Tools for Python
 Name:       scipy
 Version:    1.0.0
-Release:    18%{?dist}
+Release:    19%{?dist}
 
 Group:      Development/Libraries
 # BSD -- whole package except:
@@ -286,6 +286,10 @@ popd
 %endif # with python3
 
 %changelog
+* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 1.0.0-19
+- Bumping due to problems with modular RPM upgrade path (#1695587)
+- Related: rhbz#1693974
+
 * Thu Nov 15 2018 Nikola Forró <nforro@redhat.com> - 1.0.0-18
 - Unbundle six
 - Resolves: rhbz#1647341
